@@ -37,8 +37,8 @@
       my_ad_view.setData(getData());
 ```
 
-```xml
 # attr
+```xml
     <declare-styleable name="AdView">
         <!-- 轮播间隔时间 -->
         <attr name="delayed_timer" format="integer"/>
